@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+blender_version_min = "4.0.0"
+version = "0.0.3"
+id = "mini_hdri_tool"
+name = "HDRI TOOL"
+tagline = "快速设置你的HDRI"
+license = ["SPDX:GPL-3.0-or-later"]
+maintainer = "浪里浇花, 来一点咖啡吗"
+type = "add-on"
+website = "https://space.bilibili.com/27284213"
+copyright = ["2026 浪里浇花, 来一点咖啡吗"]
+tags = ["Lighting", "Scene"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", ".git", "*.zip"]
